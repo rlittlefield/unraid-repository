@@ -10,6 +10,8 @@
   <Support>https://forums.unraid.net/topic/196593-support-kingemer-ryansend/</Support>
   <Project>https://github.com/rlittlefield/ryansend</Project>
   <ReadMe>https://github.com/rlittlefield/ryansend#readme</ReadMe>
+  <Icon>https://raw.githubusercontent.com/rlittlefield/unraid-repository/main/icon.png</Icon>
+  <Screenshot>https://raw.githubusercontent.com/rlittlefield/unraid-repository/main/images/ryansend-file-browser.png</Screenshot>
   <Overview>ryansend lets you share files on your computer via public download URLs with cryptographic tokens that automatically expire. Perfect for sharing large files directly from your home server without needing special software, accounts, or VPNs.&#13;
 &#13;
 Features:&#13;
@@ -22,6 +24,29 @@ Features:&#13;
 &#x2022; No external tracking or requests (except optional ko-fi link)&#13;
 &#13;
 The admin panel (if enabled) will be available at /admin/login with a randomly generated password shown in the container logs.</Overview>
+  <Changes>
+### 1.12.3 (2026-12-04)
+- Combine release images with buildx imagetools (#18)
+
+### 1.12.2 (2026-12-04)
+- Publish releases as beta and promote to latest on approval (#17)
+
+### 1.12.1 (2026-12-04)
+- Update the pinned Rust toolchain to stable 1.100.1 (#16)
+
+### 1.12.0 (2026-12-04)
+- Add directory sharing as streamed ZIP downloads (#3)
+- Add security advisory bot and merge-to-release flow (#5)
+- Move security triage to a private repository (#7)
+- Only open security PRs when there is something to fix (#9)
+- Install cargo-audit from a verified release binary (#10)
+- Replace chrono with jiff (#11)
+- Bump cookie and url for RUSTSEC-2026-0594 and RUSTSEC-2026-0592 (#13)
+- Pin the Rust toolchain to stable 1.92.0 (#14)
+- Use P-384 certificate keys and prefer post-quantum key exchange (#15)
+
+Full release notes: https://github.com/rlittlefield/ryansend/releases
+  </Changes>
   <Category>Tools: Network:Web Status:Beta</Category>
   <WebUI>http://[IP]:[PORT:3001]/</WebUI>
   <Config Name="Sharing Port" Target="3000" Default="3000" Mode="tcp" Description="Main ryansend port for file sharing URLs. " Type="Port" Display="always" Required="true" Mask="false">3000</Config>
